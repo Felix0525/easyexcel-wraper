@@ -1,3 +1,5 @@
+
+
 # easyexcel-wraper
 
 ## easyexcel-wraper是什么?
@@ -7,7 +9,7 @@
 ## easyexcel-wraper有哪些功能？
 
 * 在easyexcel的基础上进行封装，方便读取excel内容，避免在主业务代码中嵌入重复繁琐的样本代码
-* 支持Hibernate-validator验证框架，可使用诸如@NotBlank,@NotDuiplicate的注解
+* 支持Hibernate-validator验证框架，可使用诸如@NotBlank,@NotDuplicate的注解
 
 ## 如何使用
 
